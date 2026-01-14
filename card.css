@@ -1,0 +1,57 @@
+ body{
+    font-family:Arial, Helvetica, sans-serif ;
+    background:linear-gradient(135deg,  #d887c4,#ce2b77);
+    height: 100vh;
+    margin:0;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+ }
+ .card{
+    width:min(90vw,340px);
+    background:white;
+    border-radius:20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0, 1);
+    text-align: center;
+
+ }
+ .card img{
+    aspect-ratio:4/3;
+    height:auto;
+    object-fit: cover;
+    clip-path: polygon(0 0,100% 0,100% 75% ,60% 95%,0 75%);
+    filter:grayscale(1);
+    transition:filter 0.4s ease-in-out , transform 0.35s ease;
+
+ }
+ .card img:hover{
+    transform:translateY(-8px) scale(1.02);
+    filter:none;
+ }
+ .card h2{
+    margin:15px 0 10px;
+    font-size:1.5rem;
+    color:#333;
+ }
+ .card p{
+    margin:0 20px 20px;
+    font-size:0.9rem;
+    color:#555;
+ }
+ .card button{
+    margin-bottom:20px;
+    padding:10pz 20px;
+    border:none;
+    border-radius:30px;
+    background: linear-gradient(135deg ,#e84cc1, #7e1144);
+    color:#151313;
+    cursor:pointer;
+    transition:transform 0.3s ease ;
+
+ }
+
+ .card button:hover{
+    transform : scale(1.1);
+ }
